@@ -1,9 +1,6 @@
 # gcp_cloud_dlp_api
 Cloud Data Loss Prevention (Cloud DLP) is now a part of Sensitive Data Protection. The API name remains the same: Cloud Data Loss Prevention API (DLP API). 
 
-# Cloud Data Loss Prevention (now part of Sensitive Data Protection)
-# feedbackSensitive Data Protection (DLP API)
-
 <img width="874" height="569" alt="Screenshot 2026-01-26 6 07 19 PM" src="https://github.com/user-attachments/assets/f156ff78-3958-4606-bd2b-0131493ca0a6" />
 <img width="885" height="626" alt="Screenshot 2026-01-26 6 13 00 PM" src="https://github.com/user-attachments/assets/e3a5d2bb-0e8a-4cb8-82a4-a62bd1970eb7" />
 <img width="915" height="626" alt="Screenshot 2026-01-26 6 13 32 PM" src="https://github.com/user-attachments/assets/8ef862a3-7e1c-44e7-929e-3da6d9c99b8e" />
